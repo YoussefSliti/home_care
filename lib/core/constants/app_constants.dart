@@ -1,7 +1,7 @@
 class AppConstants {
   // ⚠️ REMPLACEZ PAR VOS VRAIES CLÉS SUPABASE
-  static const String supabaseUrl = 'https://wsgtbmogitnqdgpttuza.supabase.co';
-  static const String supabaseAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndzZ3RibW9naXRucWRncHR0dXphIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjExNjI4NzUsImV4cCI6MjA3NjczODg3NX0.CvghP-vzFA0mcLr1w5mD4CvXleMv5lziltu0mD43ToU';
+  static const String supabaseUrl = 'https://aajkcthexezczcrlzdsk.supabase.co';
+  static const String supabaseAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFhamtjdGhleGV6Y3pjcmx6ZHNrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI2NTI5OTIsImV4cCI6MjA5ODIyODk5Mn0.C527O-tLN53GHyT3QYYGTEiqcLgPHwZfu-shVJUHywY';
 
   static const List<String> serviceCategories = [
     'Ménage',

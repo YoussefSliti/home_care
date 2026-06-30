@@ -15,7 +15,7 @@ class SupabaseService {
           .from('profiles')
           .select()
           .eq('user_type', 'PRESTATAIRE')
-          .eq('is_verified', true)
+          //.eq('is_verified', true)
           .order('rating', ascending: false);
 
       if (response.isEmpty) {
